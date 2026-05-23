@@ -1,0 +1,15 @@
+runtime/
+node_modules/
+.venv/
+.DS_Store
+slide/
+__pycache__/
+*.pyc
+.runtime-*/
+build/
+release/
+.vscode/
+.env
+*.log
+test_*.py
+.shortviet-studio/

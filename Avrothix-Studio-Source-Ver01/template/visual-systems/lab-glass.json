@@ -1,0 +1,8 @@
+{
+  "id": "lab-glass",
+  "name": "Lab Glass",
+  "purpose": "AI, science, health, research, product experiments, and technical analysis.",
+  "aesthetic": "Soft glass, pale lab light, translucent cards, cool analytical mood.",
+  "defaultTemplatePack": "blueprint",
+  "defaultMotionPack": "iceberg"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "chalkboard-class",
+  "name": "Chalkboard Class",
+  "purpose": "Education, tutorials, conceptual explainers, and step-by-step lessons.",
+  "aesthetic": "Chalkboard, dashed outlines, warm chalk accents, classroom clarity.",
+  "defaultTemplatePack": "blueprint",
+  "defaultMotionPack": "timeline"
+}

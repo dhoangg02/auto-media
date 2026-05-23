@@ -1,0 +1,8 @@
+{
+  "id": "market-ledger",
+  "name": "Market Ledger",
+  "purpose": "Commerce, finance, SaaS, performance marketing, and business breakdowns.",
+  "aesthetic": "Ledger paper, muted green, amber highlights, dashboard-like cards.",
+  "defaultTemplatePack": "commerce",
+  "defaultMotionPack": "radar"
+}

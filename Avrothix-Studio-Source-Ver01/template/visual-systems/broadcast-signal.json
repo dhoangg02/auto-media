@@ -1,0 +1,8 @@
+{
+  "id": "broadcast-signal",
+  "name": "Broadcast Signal",
+  "purpose": "Breaking news, platform changes, social media stories, and urgent updates.",
+  "aesthetic": "TV broadcast contrast, red signal bars, scanlines, bold headline blocks.",
+  "defaultTemplatePack": "newsroom",
+  "defaultMotionPack": "radar"
+}

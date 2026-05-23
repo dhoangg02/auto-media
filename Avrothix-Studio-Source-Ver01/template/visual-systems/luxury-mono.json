@@ -1,0 +1,8 @@
+{
+  "id": "luxury-mono",
+  "name": "Luxury Mono",
+  "purpose": "Founder stories, premium brands, case studies, and polished business narratives.",
+  "aesthetic": "Black and ivory, gold linework, restrained premium editorial tone.",
+  "defaultTemplatePack": "casefile",
+  "defaultMotionPack": "orbit"
+}

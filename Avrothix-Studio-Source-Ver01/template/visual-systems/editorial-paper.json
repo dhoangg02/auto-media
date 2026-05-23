@@ -1,0 +1,8 @@
+{
+  "id": "editorial-paper",
+  "name": "Editorial Paper",
+  "purpose": "Magazine/newsletter style for explainers, news recaps, and thoughtful commentary.",
+  "aesthetic": "Warm paper, editorial typography, light surfaces, print-grid texture.",
+  "defaultTemplatePack": "newsroom",
+  "defaultMotionPack": "timeline"
+}

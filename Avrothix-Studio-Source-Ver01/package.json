@@ -1,0 +1,59 @@
+{
+  "name": "shortviet-studio",
+  "version": "1.0.2",
+  "private": true,
+  "author": "Avrothix",
+  "description": "Commercial desktop studio for the Avrothix local video render workflow.",
+  "main": "desktop/main.js",
+  "scripts": {
+    "web": "python3 web_server.py",
+    "desktop": "electron .",
+    "desktop:dev": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --mac",
+    "dist:mac": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "^30.5.1",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "studio.avrothix.desktop",
+    "productName": "Avrothix Studio",
+    "artifactName": "Avrothix-Studio-${version}-${os}-${arch}.${ext}",
+    "asar": false,
+    "afterPack": "build/afterPack.js",
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "files": [
+      "desktop/**/*",
+      "web/**/*",
+      "template/**/*",
+      "*.py",
+      "requirements.txt",
+      "README.md",
+      "worfklow.md"
+    ],
+    "mac": {
+      "icon": "build/icon.icns",
+      "category": "public.app-category.video",
+      "singleArchFiles": "Contents/Resources/runtime/**",
+      "extraResources": [
+        {
+          "from": "runtime/macos-arm64",
+          "to": "runtime/macos-arm64"
+        },
+        {
+          "from": "runtime/macos-x64",
+          "to": "runtime/macos-x64"
+        }
+      ],
+      "target": [
+        "dmg",
+        "zip"
+      ]
+    }
+  }
+}
